@@ -60,14 +60,14 @@
   "en": " aria-current=\"true\""
  },
  "index.k0013": {
-  "es": "Para quien sabe que se equivoca más de lo que quisiera",
-  "pt": "Para quem sabe que erra mais do que gostaria",
-  "en": "For people who know they are wrong more often than they would like"
+  "es": "Organiza tus expectativas, estima pasos más claros, ajusta lo que estimas",
+  "pt": "Organize suas expectativas, estime passos mais claros, ajuste o que você estima",
+  "en": "Organize your expectations, estimate clearer steps, adjust what you estimate"
  },
  "index.k0014": {
-  "es": "Ajusta lo que predices de ti",
-  "pt": "Ajuste o que você prevê de si",
-  "en": "Calibrate what you predict about yourself"
+  "es": "Tú pones tus expectativas; nosotros, la ciencia simplificada para comprenderlas",
+  "pt": "Você coloca suas expectativas; nós, a ciência simplificada para compreendê-las",
+  "en": "You bring your expectations; we bring the simplified science to understand them"
  },
  "index.k0015": {
   "es": "El problema:</b> tu expectativa y tu realidad no coinciden. La brecha duele o confunde. La app ESTIMAT puede ayudarte a negociarla",
@@ -85,9 +85,9 @@
   "en": "See how it works"
  },
  "index.k0018": {
-  "es": "A veces tenemos expectativas simples",
-  "pt": "Às vezes temos expectativas simples",
-  "en": "Sometimes we have simple expectations"
+  "es": "Toda necesidad trae expectativa, a veces, esperamos cosas simples",
+  "pt": "Toda necessidade traz expectativa, às vezes, esperamos coisas simples",
+  "en": "Every need brings an expectation; sometimes we expect simple things"
  },
  "index.k0019": {
   "es": "Un caño lleva agua hacia una planta, la expectativa. Falta un codo y el agua se derrama antes, en la realidad",
@@ -305,9 +305,9 @@
   "en": "How it works"
  },
  "index.k0062": {
-  "es": "Nosotros: mapeamos expectativas, actuamos y comparamos los resultados. Cada vuelta te da un dato nuevo sobre cómo predices",
-  "pt": "Nós: mapeamos expectativas, agimos e comparamos os resultados. Cada volta te dá um dado novo sobre como você prevê",
-  "en": "We map expectations, act and compare the results. Each turn gives you a new data point on how you predict"
+  "es": "Nosotros: organizamos juntos tus expectativas en metas y pasos chicos, estimas tu acción y actúas, y comparamos los resultados con lo que estimaste. Cada vuelta te da un dato nuevo sobre cómo predices",
+  "pt": "Nós: organizamos juntos suas expectativas em metas e pequenos passos, você estima sua ação e age, e comparamos os resultados com o que você estimou. Cada volta te dá um dado novo sobre como você prevê",
+  "en": "Together we organize your expectations into goals and small steps, you estimate your action and act, and we compare the results with what you estimated. Each turn gives you a new data point on how you predict"
  },
  "index.k0063": {
   "es": "Empieza por una parte",
@@ -335,9 +335,9 @@
   "en": "9ec075e489"
  },
  "index.k0068": {
-  "es": "Mapeamos expectativas</b>Ordenas lo que quieres en 8 áreas: conquistar u ofrecer, en cuatro niveles. Luego lo divides en metas concretas",
-  "pt": "Mapeamos expectativas</b>Você organiza o que quer em 8 áreas: conquistar ou oferecer, em quatro níveis. Depois divide em metas concretas",
-  "en": "We map expectations</b>You sort what you want into 8 areas: to conquer or to offer, across four levels. Then you split it into concrete goals"
+  "es": "Organizamos juntos tus expectativas en metas y pasos chicos</b>Ordenas lo que quieres en 8 áreas: conquistar u ofrecer, en cuatro niveles. Luego lo conviertes en metas concretas",
+  "pt": "Organizamos juntos suas expectativas em metas e pequenos passos</b>Você organiza o que quer em 8 áreas: conquistar ou oferecer, em quatro níveis. Depois transforma em metas concretas",
+  "en": "Together we organize your expectations into goals and small steps</b>You sort what you want into 8 areas: to conquer or to offer, across four levels. Then you turn it into concrete goals"
  },
  "index.k0069": {
   "es": "Pantalla de afecto con Ansiedad elegida",
@@ -345,9 +345,9 @@
   "en": "Affect screen with Anxiety selected"
  },
  "index.k0070": {
-  "es": "Actuamos</b>Nombras tu afecto y predices esfuerzo y satisfacción. Cada emoción muestra para qué sirve y cómo puede cambiar tu predicción",
-  "pt": "Agimos</b>Você nomeia seu afeto e prevê esforço e satisfação. Cada emoção mostra para que serve e como pode mudar sua previsão",
-  "en": "We act</b>You name your affect and predict effort and satisfaction. Each emotion shows what it is for and how it can change your prediction"
+  "es": "Estimas tu acción y actúas</b>Nombras tu afecto y predices esfuerzo y satisfacción. Cada emoción muestra para qué sirve y cómo puede cambiar tu predicción",
+  "pt": "Você estima sua ação e age</b>Você nomeia seu afeto e prevê esforço e satisfação. Cada emoção mostra para que serve e como pode mudar sua previsão",
+  "en": "You estimate your action and act</b>You name your affect and predict effort and satisfaction. Each emotion shows what it is for and how it can change your prediction"
  },
  "index.k0071": {
   "es": "b0a38d5b02",
@@ -365,9 +365,9 @@
   "en": "a872de2acd"
  },
  "index.k0074": {
-  "es": "Comparamos los resultados</b>Registras lo que obtuviste. La app compara predicción con resultado, por área, por emoción y en el tiempo",
-  "pt": "Comparamos os resultados</b>Você registra o que obteve. O app compara previsão com resultado, por área, por emoção e no tempo",
-  "en": "We compare the results</b>You log what you got. The app compares prediction with outcome, by area, by emotion and over time"
+  "es": "Comparamos los resultados con lo que estimaste</b>Registras lo que obtuviste. La app compara predicción con resultado, por área, por emoción y en el tiempo",
+  "pt": "Comparamos os resultados com o que você estimou</b>Você registra o que obteve. O app compara previsão com resultado, por área, por emoção e no tempo",
+  "en": "We compare the results with what you estimated</b>You log what you got. The app compares prediction with outcome, by area, by emotion and over time"
  },
  "index.k0075": {
   "es": "Inicio con nivel 3 y el árbol",
@@ -385,9 +385,9 @@
   "en": "Screens show sample data. The app is in Spanish and Portuguese"
  },
  "index.k0078": {
-  "es": "Apostemos juntos: cuanto más te conoces, más fluyes",
-  "pt": "Apostemos juntos: quanto mais você se conhece, mais você flui",
-  "en": "Let’s bet together: the more you know yourself, the more you flow"
+  "es": "Apostemos juntos: cuanto más te comprendes, más fluyes hacia tu bienestar",
+  "pt": "Apostemos juntos: quanto mais você se compreende, mais flui rumo ao seu bem-estar",
+  "en": "Let’s bet together: the more you understand yourself, the more you flow toward your well-being"
  },
  "index.k0079": {
   "es": "afectos",
@@ -605,9 +605,9 @@
   "en": "Predict → resolve → score"
  },
  "index.k0122": {
-  "es": "Mapeas, nombras, predices, comparas y ajustas",
-  "pt": "Você mapeia, nomeia, prevê, compara e ajusta",
-  "en": "You map, name, predict, compare and adjust"
+  "es": "Organizas, nombras, predices, comparas y ajustas",
+  "pt": "Você organiza, nomeia, prevê, compara e ajusta",
+  "en": "You organize, name, predict, compare and adjust"
  },
  "index.k0123": {
   "es": "Ánimo en una escala que eliges, más actividades",
@@ -1235,9 +1235,9 @@
   "en": "With the ESTIMAT app we seek your long-term wellbeing. We propose a path: knowing yourself with your own data, in what goes well and in what goes badly. You see where your predictions about yourself fail and you decide better with that. That it works is a bet, and we invite you to make it with us. It may help you a lot or a little. In the end you will have data to judge how much knowing yourself is worth in your life"
  },
  "afecto.k0019": {
-  "es": "es una app de autoconocimiento con tus propios datos. Mapeas tus expectativas en metas, actúas con una predicción y después comparas los resultados. Así ves, con tus propios datos, qué cambios te sirven",
-  "pt": "é um app de autoconhecimento com seus próprios dados. Você mapeia suas expectativas em metas, age com uma previsão e depois compara os resultados. Assim vê, com seus próprios dados, quais mudanças funcionam para você",
-  "en": "is a self-knowledge app built on your own data. You map your expectations into goals, act with a prediction, and then compare the results. That way you see, with your own data, which changes work for you"
+  "es": "es una app de autoconocimiento con tus propios datos. Organizas tus expectativas en metas, actúas con una predicción y después comparas los resultados. Así ves, con tus propios datos, qué cambios te sirven",
+  "pt": "é um app de autoconhecimento com seus próprios dados. Você organiza suas expectativas em metas, age com uma previsão e depois compara os resultados. Assim vê, com seus próprios dados, quais mudanças funcionam para você",
+  "en": "is a self-knowledge app built on your own data. You organize your expectations into goals, act with a prediction, and then compare the results. That way you see, with your own data, which changes work for you"
  },
  "afecto.k0020": {
   "es": "El afecto entra en ese ciclo. El ánimo tiñe las predicciones, y nombrar lo que sientes ayuda a regularlo. Por eso, antes de actuar y al terminar, eliges cómo te sientes",
@@ -1255,9 +1255,9 @@
   "en": "The cycle of the ESTIMAT app"
  },
  "afecto.k0023": {
-  "es": "Mapear:</b> divides tus expectativas en metas",
-  "pt": "Mapear:</b> você divide suas expectativas em metas",
-  "en": "Map:</b> you split your expectations into goals"
+  "es": "Organizar:</b> ordenas tus expectativas en metas",
+  "pt": "Organizar:</b> você ordena suas expectativas em metas",
+  "en": "Organize:</b> you sort your expectations into goals"
  },
  "afecto.k0024": {
   "es": "Actuar:</b> eliges una acción y predices esfuerzo y satisfacción",
@@ -1730,9 +1730,9 @@
   "en": "ESTIMAT app loop: goal and prediction, action, result, comparison and adjustment"
  },
  "sistemas.k0024": {
-  "es": "Mapear",
-  "pt": "Mapear",
-  "en": "Map"
+  "es": "Organizar",
+  "pt": "Organizar",
+  "en": "Organize"
  },
  "sistemas.k0025": {
   "es": "Actuar",
@@ -1905,9 +1905,9 @@
   "en": "What organizations learned"
  },
  "sistemas.k0059": {
-  "es": "Las organizaciones usan este ciclo hace décadas. El ciclo de Deming (planificar, hacer, verificar, actuar) es el mismo que mapear, actuar y comparar los resultados",
-  "pt": "As organizações usam esse ciclo há décadas. O ciclo de Deming (planejar, fazer, verificar, agir) é o mesmo que mapear, agir e comparar os resultados",
-  "en": "Organizations have used this loop for decades. The Deming cycle (plan, do, check, act) is the same as mapping, acting and comparing the results"
+  "es": "Las organizaciones usan este ciclo hace décadas. El ciclo de Deming (planificar, hacer, verificar, actuar) es el mismo que organizar, actuar y comparar los resultados",
+  "pt": "As organizações usam esse ciclo há décadas. O ciclo de Deming (planejar, fazer, verificar, agir) é o mesmo que organizar, agir e comparar os resultados",
+  "en": "Organizations have used this loop for decades. The Deming cycle (plan, do, check, act) is the same as organizing, acting and comparing the results"
  },
  "sistemas.k0060": {
   "es": "También aprendieron un límite. Kluger y DeNisi (1996) juntaron cientos de estudios sobre retroalimentación en el trabajo. En promedio mejoró el desempeño, pero en cerca de un tercio de los casos lo empeoró, sobre todo cuando apuntaba a la persona y no a la tarea. Por eso la app ESTIMAT compara predicciones con resultados y no califica a quien los registra",

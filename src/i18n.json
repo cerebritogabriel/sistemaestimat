@@ -60,9 +60,9 @@
   "en": " aria-current=\"true\""
  },
  "index.k0013": {
-  "es": "Organizando tus expectativas, estimando pasos más claros, ajustando lo que estimas",
-  "pt": "Organizando suas expectativas, estimando passos mais claros, ajustando o que você estima",
-  "en": "Organizing your expectations, estimating clearer steps, adjusting what you estimate"
+  "es": "Mapeando expectativas, estimando pasos más claros, ajustando a tu realidad",
+  "pt": "Mapeando expectativas, estimando passos mais claros, ajustando à sua realidade",
+  "en": "Mapping expectations, estimating clearer steps, adjusting to your reality"
  },
  "index.k0014": {
   "es": "Tú pones tus expectativas; nosotros, la ciencia simplificada para comprenderlas",
@@ -70,9 +70,9 @@
   "en": "You bring your expectations; we bring the simplified science to understand them"
  },
  "index.k0015": {
-  "es": "El problema:</b> tu expectativa y tu realidad no coinciden. La brecha duele o confunde. La app ESTIMAT puede ayudarte a negociarla",
-  "pt": "O problema:</b> sua expectativa e sua realidade não coincidem. A distância dói ou confunde. O app ESTIMAT pode ajudar você a negociá-la",
-  "en": "The problem:</b> your expectation and your reality do not match. The gap hurts or confuses. The ESTIMAT app may help you negotiate it"
+  "es": "El problema:</b> crees que un informe te va a llevar una hora y te lleva tres. Esperabas disfrutar una salida y vuelves cansado. Tu expectativa y tu realidad no coinciden, y esa brecha duele o confunde. La app ESTIMAT puede ayudarte a ajustarlas",
+  "pt": "O problema:</b> você acha que um relatório vai levar uma hora e leva três. Esperava curtir um passeio e volta cansado. Sua expectativa e sua realidade não coincidem, e essa lacuna dói ou confunde. O app ESTIMAT pode te ajudar a ajustá-las",
+  "en": "The problem:</b> you think a report will take one hour and it takes three. You expected to enjoy an outing and come back tired. Your expectation and your reality don't match, and that gap hurts or confuses. The ESTIMAT app can help you adjust them"
  },
  "index.k0016": {
   "es": "En la app ESTIMAT buscamos tu bienestar a largo plazo. Proponemos un camino: conocerte con tus propios datos, en lo que te sale bien y en lo que te sale mal. Ves dónde fallan tus predicciones sobre ti y decides mejor con eso. Que funcione es una apuesta, y te invitamos a hacerla con nosotros. Puede ayudarte mucho o poco. Al final tendrás datos para juzgar cuánto vale conocerte en tu vida",
@@ -3538,5 +3538,235 @@
   "es": "Hace que todo parezca sin sentido; ese juicio suele ser el ánimo, no la realidad",
   "pt": "Faz tudo parecer sem sentido; esse juízo costuma ser o ânimo, não a realidade",
   "en": "It makes everything seem pointless; that judgment is usually the mood, not reality"
+ },
+ "index.k0526": {
+  "es": "Contabilidad",
+  "pt": "Contabilidade",
+  "en": "Accounting"
+ },
+ "index.k0527": {
+  "es": "Contabilizamos lo que no queremos perder, como el dinero. ¿Por qué no contabilizamos nuestra satisfacción y nuestro esfuerzo?",
+  "pt": "Contabilizamos o que não queremos perder, como o dinheiro. Por que não contabilizamos nossa satisfação e nosso esforço?",
+  "en": "We keep accounts of what we don't want to lose, like money. Why don't we keep accounts of our satisfaction and effort?"
+ },
+ "index.k0528": {
+  "es": "Porque son conceptos más complejos y difíciles de medir. Sin medirlos, cuesta ver los resultados: dónde perdemos y dónde conviene cambiar",
+  "pt": "Porque são conceitos mais complexos e difíceis de medir. Sem medi-los, fica difícil ver os resultados: onde perdemos e onde vale a pena mudar",
+  "en": "Because they are more complex and harder to measure. Without measuring them, it's hard to see the results: where we lose and where it pays to change"
+ },
+ "index.k0529": {
+  "es": "Para resolver eso, modelamos formas de medir lo abstracto, de comprender las emociones y de bajar expectativas abstractas a metas concretas",
+  "pt": "Para resolver isso, modelamos formas de medir o abstrato, de compreender as emoções e de transformar expectativas abstratas em metas concretas",
+  "en": "To solve that, we model ways to measure the abstract, to understand emotions and to turn abstract expectations into concrete goals"
+ },
+ "index.k0530": {
+  "es": "Esfuerzo y satisfacción, lado a lado, en la app",
+  "pt": "Esforço e satisfação, lado a lado, no app",
+  "en": "Effort and satisfaction, side by side, in the app"
+ },
+ "index.k0531": {
+  "es": "Diario de bienestar",
+  "pt": "Diário de bem-estar",
+  "en": "Wellbeing journal"
+ },
+ "index.k0532": {
+  "es": "Creemos que vamos a mirar el celular cinco minutos y se nos va una hora. Creemos que el domingo vamos a descansar y llegamos al lunes más cansados.",
+  "pt": "Achamos que vamos olhar o celular cinco minutos e lá se vai uma hora. Achamos que no domingo vamos descansar e chegamos à segunda mais cansados.",
+  "en": "We think we'll look at our phone for five minutes and an hour goes by. We think we'll rest on Sunday and reach Monday more tired."
+ },
+ "index.k0533": {
+  "es": "Nuestras expectativas fallan, y casi nunca lo medimos.",
+  "pt": "Nossas expectativas falham, e quase nunca medimos isso.",
+  "en": "Our expectations fail, and we almost never measure it."
+ },
+ "index.k0534": {
+  "es": "Para eso creamos ESTIMAT:",
+  "pt": "Para isso criamos o ESTIMAT:",
+  "en": "That's why we created ESTIMAT:"
+ },
+ "index.k0535": {
+  "es": "Mapeas tus expectativas.",
+  "pt": "Você mapeia suas expectativas.",
+  "en": "You map your expectations."
+ },
+ "index.k0536": {
+  "es": "Estimas pasos más claros.",
+  "pt": "Estima passos mais claros.",
+  "en": "You estimate clearer steps."
+ },
+ "index.k0537": {
+  "es": "Las ajustas a tu realidad.",
+  "pt": "E as ajusta à sua realidade.",
+  "en": "You adjust them to your reality."
+ },
+ "index.k0538": {
+  "es": "Nuestra apuesta: cuanto mejor nos comprendemos, más bienestar.",
+  "pt": "Nossa aposta: quanto melhor nos compreendemos, mais bem-estar.",
+  "en": "Our bet: the better we understand ourselves, the more wellbeing."
+ },
+ "index.k0539": {
+  "es": "Te invitamos a un plan:",
+  "pt": "Convidamos você a um plano:",
+  "en": "We invite you to a plan:"
+ },
+ "index.k0540": {
+  "es": "Conquistar",
+  "pt": "Conquistar",
+  "en": "Conquer"
+ },
+ "index.k0541": {
+  "es": "Ofrecer",
+  "pt": "Oferecer",
+  "en": "Offer"
+ },
+ "index.k0542": {
+  "es": "El mapeo, en la app",
+  "pt": "O mapeamento, no app",
+  "en": "Mapping, in the app"
+ },
+ "index.k0543": {
+  "es": "El mapa",
+  "pt": "O mapa",
+  "en": "The map"
+ },
+ "index.k0544": {
+  "es": "Tener un buen mapa puede traernos al presente de forma natural.",
+  "pt": "Ter um bom mapa pode nos trazer ao presente de forma natural.",
+  "en": "A good map can bring us back to the present, naturally."
+ },
+ "index.k0545": {
+  "es": "Hoy, con tanta incertidumbre sobre el futuro y las tecnologías, hay algo que sí está en nuestras manos: saber si estamos haciendo lo que nos da más satisfacción a largo plazo, con menos esfuerzo, en cada momento.",
+  "pt": "Hoje, com tanta incerteza sobre o futuro e as tecnologias, há algo que está nas nossas mãos: saber se estamos fazendo o que nos dá mais satisfação a longo prazo, com menos esforço, em cada momento.",
+  "en": "Today, with so much uncertainty about the future and technology, there is something in our hands: knowing whether we are doing what gives us the most long-term satisfaction, with less effort, at each moment."
+ },
+ "index.k0546": {
+  "es": "Algo que puede ayudarnos a disfrutar el hoy es saber que tenemos el mejor plan posible. Así el cerebro no necesita seguir dándole vueltas.",
+  "pt": "Algo que pode nos ajudar a aproveitar o hoje é saber que temos o melhor plano possível. Assim o cérebro não precisa continuar dando voltas.",
+  "en": "Something that can help us enjoy today is knowing we have the best possible plan. Then the brain doesn't need to keep going around in circles."
+ },
+ "index.k0547": {
+  "es": "Masicampo y Baumeister (2011), Journal of Personality and Social Psychology: las metas sin cumplir siguen apareciendo en la mente y distraen; armar un plan concreto para ellas redujo esos pensamientos, aunque la meta todavía no estuviera cumplida.",
+  "pt": "Masicampo e Baumeister (2011), Journal of Personality and Social Psychology: as metas não cumpridas continuam aparecendo na mente e distraem; montar um plano concreto para elas reduziu esses pensamentos, mesmo com a meta ainda não cumprida.",
+  "en": "Masicampo and Baumeister (2011), Journal of Personality and Social Psychology: unfulfilled goals keep popping into the mind and distract; making a concrete plan for them reduced those thoughts, even though the goal was not yet fulfilled."
+ },
+ "index.k0548": {
+  "es": "¿Por qué no contabilizamos nuestra satisfacción?",
+  "pt": "Por que não contabilizamos nossa satisfação?",
+  "en": "Why don't we account for our satisfaction?"
+ },
+ "index.k0549": {
+  "es": "El dinero nos ayuda a tener satisfacción, pero no solemos contabilizar la satisfacción.",
+  "pt": "O dinheiro nos ajuda a ter satisfação, mas não costumamos contabilizar a satisfação.",
+  "en": "Money helps us have satisfaction, but we don't usually account for satisfaction."
+ },
+ "index.k0550": {
+  "es": "Killingsworth, Kahneman y Mellers (2023), PNAS: para la mayoría, la felicidad sigue subiendo con el ingreso; en el 20 % más infeliz deja de subir a partir de unos 100.000 dólares al año. Un reanálisis posterior discute dónde está ese techo.",
+  "pt": "Killingsworth, Kahneman e Mellers (2023), PNAS: para a maioria, a felicidade continua subindo com a renda; nos 20 % mais infelizes ela para de subir a partir de uns 100.000 dólares por ano. Uma reanálise posterior discute onde fica esse teto.",
+  "en": "Killingsworth, Kahneman and Mellers (2023), PNAS: for most people, happiness keeps rising with income; in the unhappiest 20 % it stops rising at around 100,000 dollars a year. A later reanalysis debates where that ceiling lies."
+ },
+ "index.k0551": {
+  "es": "Pero el altruismo eficaz ya empezó a medir cuánta satisfacción con la vida generan los proyectos sociales.",
+  "pt": "Mas o altruísmo eficaz já começou a medir quanta satisfação com a vida os projetos sociais geram.",
+  "en": "But effective altruism has already begun to measure how much life satisfaction social projects generate."
+ },
+ "index.k0552": {
+  "es": "El Happier Lives Institute usa los WELLBY: 1 WELLBY es 1 punto más de satisfacción con la vida, en una escala de 0 a 10, durante 1 año, para 1 persona. Así compara organizaciones: las mejores generan cientos de veces más felicidad por dólar que otras (World Happiness Report 2025, cap. 8).",
+  "pt": "O Happier Lives Institute usa os WELLBY: 1 WELLBY é 1 ponto a mais de satisfação com a vida, numa escala de 0 a 10, durante 1 ano, para 1 pessoa. Assim compara organizações: as melhores geram centenas de vezes mais felicidade por dólar que outras (World Happiness Report 2025, cap. 8).",
+  "en": "The Happier Lives Institute uses WELLBYs: 1 WELLBY is 1 extra point of life satisfaction, on a 0 to 10 scale, for 1 year, for 1 person. That's how it compares organizations: the best generate hundreds of times more happiness per dollar than others (World Happiness Report 2025, ch. 8)."
+ },
+ "index.k0553": {
+  "es": "Nosotros proponemos medirla en tu vida, con una pregunta:",
+  "pt": "Nós propomos medi-la na sua vida, com uma pergunta:",
+  "en": "We propose measuring it in your life, with one question:"
+ },
+ "index.k0554": {
+  "es": "«¿Estoy haciendo lo que me daría más satisfacción a largo plazo?»",
+  "pt": "«Estou fazendo o que me daria mais satisfação a longo prazo?»",
+  "en": "“Am I doing what would give me the most long-term satisfaction?”"
+ },
+ "index.k0555": {
+  "es": "Satisfacción",
+  "pt": "Satisfação",
+  "en": "Satisfaction"
+ },
+ "index.k0556": {
+  "es": "¿Y nuestro esfuerzo?",
+  "pt": "E o nosso esforço?",
+  "en": "And our effort?"
+ },
+ "index.k0557": {
+  "es": "Pero hay un problema: el esfuerzo. No siempre vale el esfuerzo hacer lo mejor a largo plazo, y no siempre logramos pagar el precio.",
+  "pt": "Mas há um problema: o esforço. Nem sempre vale o esforço fazer o melhor a longo prazo, e nem sempre conseguimos pagar o preço.",
+  "en": "But there's a problem: effort. Doing what's best in the long run isn't always worth the effort, and we can't always pay the price."
+ },
+ "index.k0558": {
+  "es": "¿O habría algo que pueda hacer que me valga más el esfuerzo?",
+  "pt": "Ou haveria algo que eu possa fazer que me valha mais o esforço?",
+  "en": "Or is there something I could do that's more worth the effort?"
+ },
+ "index.k0559": {
+  "es": "Para resolver eso, volvemos al mapa: reordenamos prioridades y expectativas, y podemos dividir las metas en pasos más chicos.",
+  "pt": "Para resolver isso, voltamos ao mapa: reordenamos prioridades e expectativas, e podemos dividir as metas em passos menores.",
+  "en": "To solve that, we go back to the map: we reorder priorities and expectations, and we can split goals into smaller steps."
+ },
+ "index.k0560": {
+  "es": "La apuesta",
+  "pt": "A aposta",
+  "en": "The bet"
+ },
+ "index.k0561": {
+  "es": "Conocerte, de a poco…",
+  "pt": "Conhecer-se, aos poucos…",
+  "en": "Getting to know yourself, little by little…"
+ },
+ "index.k0562": {
+  "es": "…hace florecer tu bienestar.",
+  "pt": "…faz florescer seu bem-estar.",
+  "en": "…makes your wellbeing bloom."
+ },
+ "index.k0563": {
+  "es": "Las expectativas se ordenan en un mapa de ocho áreas",
+  "pt": "As expectativas se organizam num mapa de oito áreas",
+  "en": "Expectations are organized in a map of eight areas"
+ },
+ "index.k0564": {
+  "es": "Sobre la red de ramas se dibuja el mapa de flujo y niveles. Aparecen sus ocho colores. Se destaca la zona emocional del lado de ofrecer",
+  "pt": "Sobre a rede de ramos se desenha o mapa de fluxo e níveis. Aparecem suas oito cores. Destaca-se a zona emocional do lado de oferecer",
+  "en": "Over the network of branches, the map of flow and levels is drawn. Its eight colors appear. The emotional zone on the offering side is highlighted"
+ },
+ "index.k0565": {
+  "es": "Fuente",
+  "pt": "Fonte",
+  "en": "Source"
+ },
+ "index.k0566": {
+  "es": "El recipiente de satisfacción de la app, llenándose mientras se mide",
+  "pt": "O recipiente de satisfação do app, enchendo enquanto é medido",
+  "en": "The app's satisfaction vessel, filling as it is measured"
+ },
+ "index.k0567": {
+  "es": "El recipiente de esfuerzo de la app, llenándose mientras se mide",
+  "pt": "O recipiente de esforço do app, enchendo enquanto é medido",
+  "en": "The app's effort vessel, filling as it is measured"
+ },
+ "index.k0568": {
+  "es": "La pieza encaja, el agua sube por el caño y la planta brota",
+  "pt": "A peça encaixa, a água sobe pelo cano e a planta brota",
+  "en": "The piece fits, water rises through the pipe and the plant sprouts"
+ },
+ "index.k0569": {
+  "es": "1. Organizamos juntos tus expectativas en metas y pasos chicos",
+  "pt": "1. Organizamos juntos suas expectativas em metas e pequenos passos",
+  "en": "1. Together we organize your expectations into goals and small steps"
+ },
+ "index.k0570": {
+  "es": "Ordenas lo que quieres en 8 áreas: conquistar u ofrecer, en cuatro niveles. Primero lo conviertes en metas intangibles o continuas, y después en metas con fines específicos.",
+  "pt": "Você organiza o que quer em 8 áreas: conquistar ou oferecer, em quatro níveis. Primeiro transforma isso em metas intangíveis ou contínuas, e depois em metas com fins específicos.",
+  "en": "You sort what you want into 8 areas: conquer or offer, on four levels. First you turn it into intangible or ongoing goals, and then into goals with specific ends."
+ },
+ "index.k0571": {
+  "es": "Lu, de la historia que trae la app. Es un personaje ilustrativo, no un caso real.",
+  "pt": "Lu, da história que vem no app. É uma personagem ilustrativa, não um caso real.",
+  "en": "Lu, from the story that comes with the app. She is an illustrative character, not a real case."
  }
 }

@@ -1720,9 +1720,9 @@
   "en": "Cybernetics studies systems that correct themselves. Norbert Wiener defined it in 1948: a system has a goal, measures its state, compares the two and acts on the difference. A thermostat does this with temperature"
  },
  "sistemas.k0022": {
-  "es": "La app ESTIMAT aplica el mismo ciclo a tus decisiones. Antes de actuar predices cuánto esfuerzo te costará y cuánta satisfacción te dará. Después registras lo que obtuviste. La diferencia entre predicción y resultado es tu señal de error, y con ella ajustas la próxima predicción",
-  "pt": "O app ESTIMAT aplica o mesmo ciclo às suas decisões. Antes de agir, você prevê quanto esforço vai custar e quanta satisfação vai dar. Depois registra o que obteve. A diferença entre previsão e resultado é seu sinal de erro, e com ela você ajusta a próxima previsão",
-  "en": "The ESTIMAT app applies the same loop to your decisions. Before acting, you predict how much effort it will cost and how much satisfaction it will bring. Afterwards you log what you got. The gap between prediction and result is your error signal, and you use it to adjust the next prediction"
+  "es": "La app ESTIMAT aplica el mismo ciclo a tus decisiones. Empieza con un solo sensor: antes de actuar estimas cuánta satisfacción te dará; después anotas si lo hiciste y cuánta te dio. La diferencia entre predicción y resultado es tu señal de error, y con ella ajustas la próxima predicción. Cuando tus datos lo piden, el ciclo suma sensores: el esfuerzo, el mapa de tus metas y tus emociones",
+  "pt": "O app ESTIMAT aplica o mesmo ciclo às suas decisões. Começa com um só sensor: antes de agir, você estima quanta satisfação vai ter; depois anota se fez e quanta teve. A diferença entre previsão e resultado é seu sinal de erro, e com ela você ajusta a próxima previsão. Quando seus dados pedem, o ciclo soma sensores: o esforço, o mapa das suas metas e suas emoções",
+  "en": "The ESTIMAT app applies the same loop to your decisions. It starts with a single sensor: before acting, you estimate how much satisfaction it will bring; afterwards you note whether you did it and how much it gave you. The gap between prediction and result is your error signal, and you use it to adjust the next prediction. When your data calls for it, the loop adds sensors: effort, the map of your goals and your emotions"
  },
  "sistemas.k0023": {
   "es": "Ciclo de la app ESTIMAT: meta y predicción, acción, resultado, comparación y ajuste",
@@ -3918,5 +3918,180 @@
   "es": "No necesitas aprender todo.",
   "pt": "Você não precisa aprender tudo.",
   "en": "You don't need to learn everything."
+ },
+ "index.h_home": {
+  "es": "index",
+  "pt": "pt",
+  "en": "en"
+ },
+ "index.h_como": {
+  "es": "como",
+  "pt": "como-pt",
+  "en": "como-en"
+ },
+ "index.h_ses": {
+  "es": "sesgos",
+  "pt": "sesgos-pt",
+  "en": "sesgos-en"
+ },
+ "index.h_afe": {
+  "es": "estimat-afecto-es",
+  "pt": "estimat-afecto-pt",
+  "en": "estimat-afecto-en"
+ },
+ "index.h_sis": {
+  "es": "estimat-sistemas",
+  "pt": "estimat-sistemas-pt",
+  "en": "estimat-sistemas-en"
+ },
+ "index.l_es": {
+  "es": " aria-current=\"true\"",
+  "pt": "",
+  "en": ""
+ },
+ "index.l_pt": {
+  "es": "",
+  "pt": " aria-current=\"true\"",
+  "en": ""
+ },
+ "index.l_en": {
+  "es": "",
+  "pt": "",
+  "en": " aria-current=\"true\""
+ },
+ "index.k0603": {
+  "es": "La app",
+  "pt": "O app",
+  "en": "The app"
+ },
+ "index.k0604": {
+  "es": "No necesitas aprender todo: solo lo que tus datos muestran que suma a tu satisfacción con el tiempo.",
+  "pt": "Você não precisa aprender tudo: só o que seus dados mostram que soma à sua satisfação com o tempo.",
+  "en": "You don't need to learn everything: only what your data shows adds to your satisfaction over time."
+ },
+ "index.k0605": {
+  "es": "Continuar la presentación",
+  "pt": "Continuar a apresentação",
+  "en": "Continue the tour"
+ },
+ "index.k0606": {
+  "es": "Nosotros proponemos medirla en tu vida: antes de hacer algo, estimas cuánta satisfacción te va a dar; después, anotas cuánta te dio.",
+  "pt": "Nós propomos medi-la na sua vida: antes de fazer algo, você estima quanta satisfação vai te dar; depois, anota quanta te deu.",
+  "en": "We propose measuring it in your life: before doing something, you estimate how much satisfaction it will give you; afterwards, you note how much it gave you."
+ },
+ "index.k0607": {
+  "es": "Con el tiempo, eso responde una pregunta: ¿estoy haciendo lo que más me satisface?",
+  "pt": "Com o tempo, isso responde uma pergunta: estou fazendo o que mais me satisfaz?",
+  "en": "Over time, that answers a question: am I doing what satisfies me most?"
+ },
+ "index.k0608": {
+  "es": "Si no te satisface, ¿el problema está en la meta o entre tus metas?",
+  "pt": "Se não te satisfaz, o problema está na meta ou entre suas metas?",
+  "en": "If it doesn't satisfy you, is the problem in the goal or between your goals?"
+ },
+ "index.k0609": {
+  "es": "En la meta",
+  "pt": "Na meta",
+  "en": "In the goal"
+ },
+ "index.k0610": {
+  "es": "Cuesta más de lo que te da: ve a Esfuerzo.",
+  "pt": "Custa mais do que te dá: vá para Esforço.",
+  "en": "It costs more than it gives you: go to Effort."
+ },
+ "index.k0611": {
+  "es": "Entre tus metas",
+  "pt": "Entre suas metas",
+  "en": "Between your goals"
+ },
+ "index.k0612": {
+  "es": "Otra vale más: ve al mapa.",
+  "pt": "Outra vale mais: vá para o mapa.",
+  "en": "Another one is worth more: go to the map."
+ },
+ "index.k0613": {
+  "es": "¿estoy haciendo lo que más me satisface, con el menor esfuerzo?",
+  "pt": "estou fazendo o que mais me satisfaz, com o menor esforço?",
+  "en": "am I doing what satisfies me most, with the least effort?"
+ },
+ "index.k0614": {
+  "es": "si no lo hiciste: bajas a un mínimo más fácil, o identificas el obstáculo y armas un plan para cuando aparezca.",
+  "pt": "se você não fez: baixa para um mínimo mais fácil, ou identifica o obstáculo e monta um plano para quando ele aparecer.",
+  "en": "if you didn't do it: you drop to an easier minimum, or you identify the obstacle and make a plan for when it shows up."
+ },
+ "index.k0615": {
+  "es": "Y con el tiempo ves la tendencia: si algo te sigue dando lo que esperabas, o si va bajando.",
+  "pt": "E com o tempo você vê a tendência: se algo continua te dando o que você esperava, ou se vai caindo.",
+  "en": "And over time you see the trend: whether something keeps giving you what you expected, or whether it drops."
+ },
+ "index.k0616": {
+  "es": "En la app ESTIMAT buscamos tu bienestar a largo plazo. Proponemos un camino: conocerte con tus propios datos, en lo que te sale bien y en lo que te sale mal. Ves dónde fallan tus predicciones sobre ti y decides mejor con eso.",
+  "pt": "No app ESTIMAT buscamos o seu bem-estar a longo prazo. Propomos um caminho: conhecer-se com seus próprios dados, no que dá certo e no que dá errado. Você vê onde suas previsões sobre si mesmo falham e decide melhor com isso.",
+  "en": "In the ESTIMAT app we aim for your long-term wellbeing. We propose a path: getting to know yourself through your own data, in what goes well and what goes badly. You see where your predictions about yourself fail and decide better with that."
+ },
+ "index.k0617": {
+  "es": "Que funcione es una apuesta, y te invitamos a hacerla con nosotros. Puede ayudarte mucho o poco. Al final tendrás datos para juzgar cuánto vale conocerte en tu vida.",
+  "pt": "Que funcione é uma aposta, e convidamos você a fazê-la conosco. Pode te ajudar muito ou pouco. No final você terá dados para julgar quanto vale se conhecer na sua vida.",
+  "en": "Whether it works is a bet, and we invite you to make it with us. It may help you a lot or a little. In the end you'll have data to judge how much knowing yourself is worth in your life."
+ },
+ "index.k0618": {
+  "es": "Diario de",
+  "pt": "Diário de",
+  "en": "Wellbeing"
+ },
+ "index.k0619": {
+  "es": "Bienestar",
+  "pt": "Bem-estar",
+  "en": "Journal"
+ },
+ "index.k0620": {
+  "es": "Mapeando expectativas,",
+  "pt": "Mapeando expectativas,",
+  "en": "Mapping expectations,"
+ },
+ "index.k0621": {
+  "es": "estimando pasos,",
+  "pt": "estimando passos,",
+  "en": "estimating steps,"
+ },
+ "index.k0622": {
+  "es": "ajustando a tu realidad.",
+  "pt": "ajustando à sua realidade.",
+  "en": "adjusting to your reality."
+ },
+ "index.k0623": {
+  "es": "El agua corre por el río de la presentación de la app",
+  "pt": "A água corre pelo rio da apresentação do app",
+  "en": "Water runs along the river of the app's intro"
+ },
+ "index.k0624": {
+  "es": "Sesgos · ESTIMAT",
+  "pt": "Vieses · ESTIMAT",
+  "en": "Biases · ESTIMAT"
+ },
+ "index.k0625": {
+  "es": "Cómo funciona · ESTIMAT",
+  "pt": "Como funciona · ESTIMAT",
+  "en": "How it works · ESTIMAT"
+ },
+ "index.menu": {
+  "es": "Menú",
+  "pt": "Menu",
+  "en": "Menu"
+ },
+ "sistemas.k0100": {
+  "es": "En la app, las emociones son uno de esos sensores que se suman: te ayudan a entender por qué algo te dio más o menos satisfacción de la que esperabas",
+  "pt": "No app, as emoções são um desses sensores que se somam: ajudam você a entender por que algo te deu mais ou menos satisfação do que você esperava",
+  "en": "In the app, emotions are one of those added sensors: they help you understand why something gave you more or less satisfaction than you expected"
+ },
+ "sistemas.k0101": {
+  "es": "Ver la página Emociones",
+  "pt": "Ver a página Emoções",
+  "en": "See the Emotions page"
+ },
+ "index.k0626": {
+  "es": "Límites",
+  "pt": "Limites",
+  "en": "Limits"
  }
 }

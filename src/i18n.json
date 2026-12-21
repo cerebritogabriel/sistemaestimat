@@ -3908,5 +3908,15 @@
   "es": "Si no coincide, nuestro diario de bienestar te va sumando herramientas para conocerte, paso a paso: mapeas tus metas y vas ganando sentido.",
   "pt": "Se não coincidir, nosso diário de bem-estar vai somando ferramentas para você se conhecer, passo a passo: você mapeia suas metas e vai ganhando sentido.",
   "en": "If they don't match, our wellbeing journal adds tools to help you know yourself, step by step: you map your goals and gain a sense of meaning."
+ },
+ "index.k0600": {
+  "es": "Si no coincide, nuestro diario de bienestar te va sumando herramientas para conocerte, paso a paso: mapeas tus metas y les vas dando sentido.",
+  "pt": "Se não coincidir, nosso diário de bem-estar vai somando ferramentas para você se conhecer, passo a passo: você mapeia suas metas e vai dando sentido a elas.",
+  "en": "If they don't match, our wellbeing journal adds tools to help you know yourself, step by step: you map your goals and give them meaning."
+ },
+ "index.k0601": {
+  "es": "No necesitas aprender todo.",
+  "pt": "Você não precisa aprender tudo.",
+  "en": "You don't need to learn everything."
  }
 }

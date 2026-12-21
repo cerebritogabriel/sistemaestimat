@@ -3768,5 +3768,95 @@
   "es": "Lu, de la historia que trae la app. Es un personaje ilustrativo, no un caso real.",
   "pt": "Lu, da história que vem no app. É uma personagem ilustrativa, não um caso real.",
   "en": "Lu, from the story that comes with the app. She is an illustrative character, not a real case."
+ },
+ "index.k0572": {
+  "es": "La herramienta para probar herramientas.",
+  "pt": "A ferramenta para testar ferramentas.",
+  "en": "The tool for testing tools."
+ },
+ "index.k0573": {
+  "es": "Creemos que el lunes empezamos la dieta, y el lunes llega otra vez. Guardamos videos, cursos y apps que prometen cambiarnos, y casi nunca los usamos.",
+  "pt": "Achamos que na segunda começamos a dieta, e a segunda chega outra vez. Guardamos vídeos, cursos e apps que prometem nos mudar, e quase nunca os usamos.",
+  "en": "We think we'll start the diet on Monday, and Monday comes around again. We save videos, courses and apps that promise to change us, and we hardly ever use them."
+ },
+ "index.k0574": {
+  "es": "Bajar de peso y comer mejor están entre los propósitos más comunes (Oscarsson y colegas, 2020, PLOS ONE). Y no es solo con la comida: en tres gimnasios de Estados Unidos, quienes pagaban cuota mensual iban unas 4,8 veces por mes, y terminaban pagando más de 17 dólares por visita cuando había una opción de 10 (DellaVigna y Malmendier, 2006).",
+  "pt": "Perder peso e comer melhor estão entre os propósitos mais comuns (Oscarsson e colegas, 2020, PLOS ONE). E não é só com a comida: em três academias dos Estados Unidos, quem pagava mensalidade ia umas 4,8 vezes por mês, e acabava pagando mais de 17 dólares por visita quando havia uma opção de 10 (DellaVigna e Malmendier, 2006).",
+  "en": "Losing weight and eating better are among the most common resolutions (Oscarsson and colleagues, 2020, PLOS ONE). And it isn't only about food: at three US gyms, members on a monthly fee went about 4.8 times a month, and ended up paying more than 17 dollars per visit when a 10-dollar option existed (DellaVigna and Malmendier, 2006)."
+ },
+ "index.k0575": {
+  "es": "Estimas tu satisfacción.",
+  "pt": "Você estima sua satisfação.",
+  "en": "You estimate your satisfaction."
+ },
+ "index.k0576": {
+  "es": "Ejecutas.",
+  "pt": "Executa.",
+  "en": "You do it."
+ },
+ "index.k0577": {
+  "es": "Comparas con lo que pasó, y si no coincide, mapeas y ajustas.",
+  "pt": "Compara com o que aconteceu e, se não coincidir, mapeia e ajusta.",
+  "en": "You compare it with what happened and, if they don't match, you map and adjust."
+ },
+ "index.k0578": {
+  "es": "¿Cuánto necesitas conocerte de verdad?",
+  "pt": "Quanto você precisa se conhecer de verdade?",
+  "en": "How well do you really need to know yourself?"
+ },
+ "index.k0579": {
+  "es": "Cuánto conocerte",
+  "pt": "Quanto se conhecer",
+  "en": "How much to know yourself"
+ },
+ "index.k0580": {
+  "es": "Conocerse cuesta tiempo y energía.",
+  "pt": "Conhecer-se custa tempo e energia.",
+  "en": "Knowing yourself costs time and energy."
+ },
+ "index.k0581": {
+  "es": "Por eso empiezas con lo mínimo, y la app te sugiere profundizar solo cuando tus datos muestran que hace falta.",
+  "pt": "Por isso você começa com o mínimo, e o app sugere aprofundar só quando seus dados mostram que faz falta.",
+  "en": "That's why you start with the minimum, and the app suggests going deeper only when your data shows it's needed."
+ },
+ "index.k0582": {
+  "es": "Bien medido, sabes qué ajustar:",
+  "pt": "Bem medido, você sabe o que ajustar:",
+  "en": "Measured well, you know what to adjust:"
+ },
+ "index.k0583": {
+  "es": "si no te dio la satisfacción que esperabas: bajas la expectativa, o comparas tus metas para elegir la que más vale en este momento;",
+  "pt": "se não te deu a satisfação que você esperava: baixa a expectativa, ou compara suas metas para escolher a que mais vale neste momento;",
+  "en": "if it didn't give you the satisfaction you expected: you lower the expectation, or compare your goals to choose the one worth most right now;"
+ },
+ "index.k0584": {
+  "es": "si no lo cumpliste: miras qué falló al hacerlo, o divides el plan en pasos más chicos y concretos.",
+  "pt": "se você não cumpriu: olha o que falhou ao fazer, ou divide o plano em passos menores e concretos.",
+  "en": "if you didn't follow through: you look at what went wrong in doing it, or split the plan into smaller, concrete steps."
+ },
+ "index.k0585": {
+  "es": "Hoy, con tanta incertidumbre sobre el futuro y las tecnologías, hay algo que sí está en nuestras manos: saber si estamos haciendo lo que nos da más satisfacción a largo plazo.",
+  "pt": "Hoje, com tanta incerteza sobre o futuro e as tecnologias, há algo que está nas nossas mãos: saber se estamos fazendo o que nos dá mais satisfação a longo prazo.",
+  "en": "Today, with so much uncertainty about the future and technology, there is something in our hands: knowing whether we are doing what gives us the most long-term satisfaction."
+ },
+ "index.k0586": {
+  "es": "La pregunta completa sería:",
+  "pt": "A pergunta completa seria:",
+  "en": "The full question would be:"
+ },
+ "index.k0587": {
+  "es": "¿estoy haciendo lo que me da más satisfacción a largo plazo, con menos esfuerzo, en cada momento?",
+  "pt": "estou fazendo o que me dá mais satisfação a longo prazo, com menos esforço, em cada momento?",
+  "en": "am I doing what gives me the most long-term satisfaction, with less effort, at each moment?"
+ },
+ "index.k0588": {
+  "es": "No siempre vale el esfuerzo hacer lo mejor a largo plazo, y no siempre logramos pagar el precio.",
+  "pt": "Nem sempre vale o esforço fazer o melhor a longo prazo, e nem sempre conseguimos pagar o preço.",
+  "en": "Doing what's best in the long run isn't always worth the effort, and we can't always pay the price."
+ },
+ "index.k0589": {
+  "es": "Conocerte con tus propios datos",
+  "pt": "Conhecer-se com seus próprios dados",
+  "en": "Knowing yourself through your own data"
  }
 }

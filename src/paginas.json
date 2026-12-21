@@ -22,5 +22,21 @@
    "pt": "estimat-sistemas-pt.html",
    "en": "estimat-sistemas-en.html"
   }
+ },
+ {
+  "plantilla": "sesgos.html",
+  "salidas": {
+   "es": "sesgos.html",
+   "pt": "sesgos-pt.html",
+   "en": "sesgos-en.html"
+  }
+ },
+ {
+  "plantilla": "como.html",
+  "salidas": {
+   "es": "como.html",
+   "pt": "como-pt.html",
+   "en": "como-en.html"
+  }
  }
 ]

@@ -930,9 +930,9 @@
   "en": "I am looking for ways to be wrong less, and not bit by bit: at the root. I tried many apps and models. There is a lot that is good and a lot that promises much, but they lacked a line tying the concepts together"
  },
  "index.k0187": {
-  "es": "La app ESTIMAT es mi intento de unirlos. De la teoría de sistemas toma la forma de dividir lo que quiero en partes. De la cibernética, el ciclo que mide cuánto me equivoco y busca corregirlo",
-  "pt": "O app ESTIMAT é minha tentativa de uni-los. Da teoria de sistemas, toma a forma de dividir o que quero em partes. Da cibernética, o ciclo que mede quanto eu erro e busca corrigi-lo",
-  "en": "The ESTIMAT app is my attempt to tie them together. From systems theory it takes a way to split what I want into parts. From cybernetics, the loop that measures how wrong I am and tries to correct it"
+  "es": "La app ESTIMAT es mi intento de unirlos. De la cibernética toma el ciclo que mide cuánto me equivoco y busca corregirlo. De la teoría de sistemas, la forma de dividir lo que quiero en partes",
+  "pt": "O app ESTIMAT é minha tentativa de uni-los. Da cibernética, toma o ciclo que mede quanto eu erro e busca corrigi-lo. Da teoria de sistemas, a forma de dividir o que quero em partes",
+  "en": "The ESTIMAT app is my attempt to tie them together. From cybernetics it takes the loop that measures how wrong I am and tries to correct it. From systems theory, a way to split what I want into parts"
  },
  "index.k0188": {
   "es": "Así la emoción deja de ser ruido. Pasa a ser un dato que puedo ajustar",
@@ -3575,9 +3575,9 @@
   "en": "We think we'll look at our phone for five minutes and an hour goes by. We think we'll rest on Sunday and reach Monday more tired."
  },
  "index.k0533": {
-  "es": "¿Seguro que tus metas valen tu esfuerzo? Midámoslo.",
-  "pt": "Tem certeza de que suas metas valem o seu esforço? Vamos medir.",
-  "en": "Are you sure your goals are worth your effort? Let’s measure it."
+  "es": "¿Tus expectativas son lo que más potencia tu bienestar? Midámoslo.",
+  "pt": "Suas expectativas são o que mais potencializa o seu bem-estar? Vamos medir.",
+  "en": "Are your expectations what boosts your well-being most? Let’s measure it."
  },
  "index.k0534": {
   "es": "Para eso creamos ESTIMAT:",
@@ -3640,9 +3640,9 @@
   "en": "Today, with so much uncertainty about the future and technology, there is something in our hands: knowing whether we are doing what gives us the most long-term satisfaction, with less effort, at each moment."
  },
  "index.k0546": {
-  "es": "Algo que puede ayudarnos a disfrutar el hoy es saber que tenemos el mejor plan posible. Así el cerebro no necesita seguir dándole vueltas.",
-  "pt": "Algo que pode nos ajudar a aproveitar o hoje é saber que temos o melhor plano possível. Assim o cérebro não precisa continuar dando voltas.",
-  "en": "Something that can help us enjoy today is knowing we have the best possible plan. Then the brain doesn't need to keep going around in circles."
+  "es": "Algo que puede ayudarnos a disfrutar el hoy es saber que tenemos el mejor plan posible. Cuando una meta tiene un plan concreto, el cerebro deja de darle tantas vueltas.",
+  "pt": "Algo que pode nos ajudar a aproveitar o hoje é saber que temos o melhor plano possível. Quando uma meta tem um plano concreto, o cérebro para de dar tantas voltas nela.",
+  "en": "Something that can help us enjoy today is knowing we have the best possible plan. When a goal has a concrete plan, the brain stops going over it so much."
  },
  "index.k0547": {
   "es": "Masicampo y Baumeister (2011), Journal of Personality and Social Psychology: las metas sin cumplir siguen apareciendo en la mente y distraen; armar un plan concreto para ellas redujo esos pensamientos, aunque la meta todavía no estuviera cumplida.",
@@ -3910,9 +3910,9 @@
   "en": "If they don't match, our wellbeing journal adds tools to help you know yourself, step by step: you map your goals and gain a sense of meaning."
  },
  "index.k0600": {
-  "es": "Si no coincide, nuestro diario de bienestar te va sumando herramientas para conocerte, paso a paso: mapeas tus metas y les vas dando sentido.",
-  "pt": "Se não coincidir, nosso diário de bem-estar vai somando ferramentas para você se conhecer, passo a passo: você mapeia suas metas e vai dando sentido a elas.",
-  "en": "If they don't match, our wellbeing journal adds tools to help you know yourself, step by step: you map your goals and give them meaning."
+  "es": "Si no coincide, nuestro diario de bienestar te va sumando herramientas: mapeas tus expectativas en metas informativas y les vas dando sentido.",
+  "pt": "Se não coincidir, nosso diário de bem-estar vai somando ferramentas: você mapeia suas expectativas em metas informativas e vai dando sentido a elas.",
+  "en": "If they don't match, our wellbeing journal adds tools: you map your expectations into informative goals and give them meaning."
  },
  "index.k0601": {
   "es": "No necesitas aprender todo.",
@@ -4133,5 +4133,180 @@
   "es": "Nuestra apuesta: si te comprendes mejor, ganas más bienestar a largo plazo.",
   "pt": "Nossa aposta: se você se compreende melhor, ganha mais bem-estar a longo prazo.",
   "en": "Our bet: if you understand yourself better, you gain more well-being in the long run."
+ },
+ "index.k0635": {
+  "es": "Diario y mapa de bienestar",
+  "pt": "Diário e mapa de bem-estar",
+  "en": "Well-being journal and map"
+ },
+ "index.k0636": {
+  "es": "Contamos el dinero y no la satisfacción",
+  "pt": "Contamos o dinheiro e não a satisfação",
+  "en": "We count money, not satisfaction"
+ },
+ "index.k0637": {
+  "es": "Guardamos videos, cursos y apps que prometen mucho, y los usamos poco.",
+  "pt": "Guardamos vídeos, cursos e apps que prometem muito, e usamos pouco.",
+  "en": "We save videos, courses and apps that promise a lot, and we barely use them."
+ },
+ "index.k0638": {
+  "es": "Cursos: en los cursos abiertos en línea de Harvard y el MIT, la mitad de los inscritos nunca entró, y solo un 3 % terminó en 2017-18 (Reich y Ruipérez-Valiente, 2019, Science). Apps: en las de bienestar emocional, a los 15 días sigue cerca del 4 % (mediana de 59 apps; Baumel y colegas, 2019). Lo de los videos es observación nuestra.",
+  "pt": "Cursos: nos cursos abertos on-line de Harvard e do MIT, metade dos inscritos nunca entrou, e só 3% terminaram em 2017-18 (Reich e Ruipérez-Valiente, 2019, Science). Apps: nos de bem-estar emocional, depois de 15 dias continuam cerca de 4% (mediana de 59 apps; Baumel e colegas, 2019). O dos vídeos é observação nossa.",
+  "en": "Courses: in the open online courses from Harvard and MIT, half of those who signed up never entered, and only 3% finished in 2017-18 (Reich and Ruipérez-Valiente, 2019, Science). Apps: with emotional well-being apps, about 4% of people are still using them after 15 days (median of 59 apps; Baumel and colleagues, 2019). The part about videos is our own observation."
+ },
+ "index.k0639": {
+  "es": "Necesitamos una herramienta para probar herramientas.",
+  "pt": "Precisamos de uma ferramenta para experimentar ferramentas.",
+  "en": "We need a tool for trying out tools."
+ },
+ "index.k0640": {
+  "es": "ESTIMAT es un diario que te va sumando piezas para mapear y filtrar lo que potencia tu satisfacción.",
+  "pt": "ESTIMAT é um diário que vai somando peças para você mapear e filtrar o que potencializa sua satisfação.",
+  "en": "ESTIMAT is a journal that keeps adding pieces to help you map and filter what boosts your satisfaction."
+ },
+ "index.k0641": {
+  "es": "¿Y si contáramos también la satisfacción?",
+  "pt": "E se contássemos também a satisfação?",
+  "en": "What if we counted satisfaction too?"
+ },
+ "index.k0642": {
+  "es": "Ya hay quienes la cuentan: el Happier Lives Institute comparó organizaciones sociales por cuánta satisfacción con la vida generan.",
+  "pt": "Já há quem conte: o Happier Lives Institute comparou organizações sociais por quanta satisfação com a vida elas geram.",
+  "en": "Some already do: the Happier Lives Institute compared charities by how much life satisfaction they create."
+ },
+ "index.k0643": {
+  "es": "Las mejores dan cientos de veces más por cada dólar que otras.",
+  "pt": "As melhores dão centenas de vezes mais por dólar do que outras.",
+  "en": "The best ones deliver hundreds of times more per dollar than others."
+ },
+ "index.k0644": {
+  "es": "Usan los WELLBY: 1 WELLBY es 1 punto más de satisfacción con la vida, en una escala de 0 a 10, durante 1 año, para 1 persona. El cálculo es del propio instituto, que recomienda a quién donar (Plant y colegas, World Happiness Report 2025, cap. 8). Compara organizaciones: que en tu vida haya diferencias así de grandes es justo lo que puedes probar.",
+  "pt": "Usam os WELLBY: 1 WELLBY é 1 ponto a mais de satisfação com a vida, numa escala de 0 a 10, durante 1 ano, para 1 pessoa. O cálculo é do próprio instituto, que recomenda para quem doar (Plant e colegas, World Happiness Report 2025, cap. 8). Ele compara organizações: se na sua vida há diferenças tão grandes assim é justamente o que você pode experimentar.",
+  "en": "They use WELLBYs: 1 WELLBY is 1 extra point of life satisfaction, on a 0 to 10 scale, for 1 year, for 1 person. The figure comes from the institute itself, which recommends where to donate (Plant and colleagues, World Happiness Report 2025, ch. 8). It compares organizations: whether your own life holds differences that large is exactly what you can test."
+ },
+ "index.k0645": {
+  "es": "Nosotros proponemos medir la satisfacción en tu vida: antes de hacer algo, estimas cuánta te va a dar; después, anotas cuánta te dio.",
+  "pt": "Nós propomos medir a satisfação na sua vida: antes de fazer algo, você estima quanta vai ter; depois, anota quanta teve.",
+  "en": "We propose measuring satisfaction in your own life: before doing something, you estimate how much it will give you; afterwards, you note how much it did."
+ },
+ "index.k0646": {
+  "es": "Por ejemplo, pruebas correr: esperas mucha satisfacción, pero suele darte menos. Pruebas caminar con un amigo: esperas poca, y suele darte mucha.",
+  "pt": "Por exemplo, você experimenta correr: espera muita satisfação, mas costuma ter menos. Experimenta caminhar com um amigo: espera pouca, e costuma ter muita.",
+  "en": "For example, you try running: you expect a lot of satisfaction, but it usually gives you less. You try walking with a friend: you expect little, and it usually gives you a lot."
+ },
+ "index.k0647": {
+  "es": "Pero ¿siempre vale el esfuerzo?",
+  "pt": "Mas será que sempre vale o esforço?",
+  "en": "But is it always worth the effort?"
+ },
+ "index.k0648": {
+  "es": "Medimos también cuánto te cuesta",
+  "pt": "Medimos também quanto custa para você",
+  "en": "We also measure what it costs you"
+ },
+ "index.k0649": {
+  "es": "A veces lo que más satisface pide un esfuerzo que hoy no puedes pagar. Por eso la pregunta completa es:",
+  "pt": "Às vezes o que mais satisfaz pede um esforço que hoje você não pode pagar. Por isso a pergunta completa é:",
+  "en": "Sometimes what satisfies you most asks for an effort you can't afford today. So the full question is:"
+ },
+ "index.k0650": {
+  "es": "¿lo que me da vale lo que me pide?",
+  "pt": "o que isso me dá vale o que me pede?",
+  "en": "is what it gives me worth what it asks of me?"
+ },
+ "index.k0651": {
+  "es": "Si no te vale, hay dos caminos:",
+  "pt": "Se não vale para você, há dois caminhos:",
+  "en": "If it isn't worth it to you, there are two paths:"
+ },
+ "index.k0652": {
+  "es": "Hacerla más liviana",
+  "pt": "Deixar mais leve",
+  "en": "Make it lighter"
+ },
+ "index.k0653": {
+  "es": "Divides la meta en pasos más chicos.",
+  "pt": "Você divide a meta em passos menores.",
+  "en": "You split the goal into smaller steps."
+ },
+ "index.k0654": {
+  "es": "Elegir otra",
+  "pt": "Escolher outra",
+  "en": "Choose another"
+ },
+ "index.k0655": {
+  "es": "Buscas en tu mapa otra que te valga más.",
+  "pt": "Você busca no seu mapa outra que valha mais para você.",
+  "en": "You look in your map for one that is worth more to you."
+ },
+ "index.k0656": {
+  "es": "ESTIMAT te va sumando piezas para los dos.",
+  "pt": "ESTIMAT vai somando peças para os dois.",
+  "en": "ESTIMAT keeps adding pieces for both."
+ },
+ "index.k0657": {
+  "es": "Con cada pieza, tu satisfacción suma un poco más.",
+  "pt": "A cada peça, sua satisfação soma um pouco mais.",
+  "en": "With each piece, your satisfaction adds up a little more."
+ },
+ "index.k0658": {
+  "es": "Reich, J. y Ruipérez-Valiente",
+  "pt": "Reich, J. e Ruipérez-Valiente",
+  "en": "Reich, J., & Ruipérez-Valiente"
+ },
+ "index.k0659": {
+  "es": "Baumel, A., Muench, F., Edan, S. y Kane",
+  "pt": "Baumel, A., Muench, F., Edan, S. e Kane",
+  "en": "Baumel, A., Muench, F., Edan, S., & Kane"
+ },
+ "index.k0660": {
+  "es": "Plant, M., McGuire, J., Dupret, S., Dwyer, R. y Stewart",
+  "pt": "Plant, M., McGuire, J., Dupret, S., Dwyer, R. e Stewart",
+  "en": "Plant, M., McGuire, J., Dupret, S., Dwyer, R., & Stewart"
+ },
+ "index.k0661": {
+  "es": ", cap. 8. <a href",
+  "pt": ", cap. 8. <a href",
+  "en": ", ch. 8. <a href"
+ },
+ "index.k0662": {
+  "es": ">Informe<",
+  "pt": ">Relatório<",
+  "en": ">Report<"
+ },
+ "index.k0663": {
+  "es": "Masicampo, E. J. y Baumeister",
+  "pt": "Masicampo, E. J. e Baumeister",
+  "en": "Masicampo, E. J., & Baumeister"
+ },
+ "index.k0664": {
+  "es": "Las demás fuentes están en la página donde se usan: Cómo funciona, Sesgos, Emociones y Ensayo.",
+  "pt": "As demais fontes estão na página onde são usadas: Como funciona, Vieses, Emoções e Ensaio.",
+  "en": "The other sources are on the page where they are used: How it works, Biases, Emotions and Essay."
+ },
+ "index.k0665": {
+  "es": "aria-label=\"Cierre\"",
+  "pt": "aria-label=\"Encerramento\"",
+  "en": "aria-label=\"Closing\""
+ },
+ "index.k0666": {
+  "es": "<span>Estimando,</span><span>probando</span><span>y mapeando tu realidad.</span>",
+  "pt": "<span>Estimando,</span><span>experimentando</span><span>e mapeando sua realidade.</span>",
+  "en": "<span>Estimating,</span><span>trying</span><span>and mapping your reality.</span>"
+ },
+ "index.k0667": {
+  "es": "Toda necesidad trae expectativa…",
+  "pt": "Toda necessidade traz expectativa…",
+  "en": "Every need brings an expectation…"
+ },
+ "index.k0668": {
+  "es": "…y falta una pequeña pieza para realizarla.",
+  "pt": "…e falta uma pequena peça para realizá-la.",
+  "en": "…and one small piece is missing to fulfill it."
+ },
+ "index.k0669": {
+  "es": "Fuentes completas",
+  "pt": "Fontes completas",
+  "en": "Full sources"
  }
 }

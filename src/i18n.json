@@ -1085,9 +1085,9 @@
   "en": "reactive"
  },
  "index.k0218": {
-  "es": "¿Es una necesidad o una alarma del cuerpo",
-  "pt": "É uma necessidade ou um alarme do corpo",
-  "en": "Is it a need or an alarm of the body"
+  "es": "¿Es una necesidad, una alarma o un placer del cuerpo",
+  "pt": "É uma necessidade, um alarme ou um prazer do corpo",
+  "en": "Is it a need, an alarm or a pleasure of the body"
  },
  "index.k0515": {
   "es": "¿Qué sientes ahora",
@@ -4235,9 +4235,9 @@
   "en": "You look in your map for one that is worth more to you."
  },
  "index.k0656": {
-  "es": "ESTIMAT te va sumando piezas para los dos.",
-  "pt": "ESTIMAT vai somando peças para os dois.",
-  "en": "ESTIMAT keeps adding pieces for both."
+  "es": "ESTIMAT te va sumando herramientas para los dos.",
+  "pt": "ESTIMAT vai somando ferramentas para os dois.",
+  "en": "ESTIMAT keeps adding tools for both."
  },
  "index.k0657": {
   "es": "Con cada pieza, tu satisfacción suma un poco más.",

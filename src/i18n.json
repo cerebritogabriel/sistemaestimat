@@ -3640,9 +3640,9 @@
   "en": "Today, with so much uncertainty about the future and technology, there is something in our hands: knowing whether we are doing what gives us the most long-term satisfaction, with less effort, at each moment."
  },
  "index.k0546": {
-  "es": "En ese caso, ESTIMAT te ofrece una pieza central: el mapeo de expectativas para el bienestar.",
-  "pt": "Nesse caso, o ESTIMAT oferece a você uma peça central: o mapeamento de expectativas para o bem-estar.",
-  "en": "In that case, ESTIMAT offers you a central piece: mapping your expectations for well-being."
+  "es": "Para eso, ESTIMAT te ofrece una pieza central: el mapeo de expectativas para el bienestar.",
+  "pt": "Para isso, o ESTIMAT oferece a você uma peça central: o mapeamento de expectativas para o bem-estar.",
+  "en": "For that, ESTIMAT offers you a central piece: mapping your expectations for well-being."
  },
  "index.k0547": {
   "es": "Masicampo y Baumeister (2011), Journal of Personality and Social Psychology: las metas sin cumplir siguen apareciendo en la mente y distraen; armar un plan concreto para ellas redujo esos pensamientos, aunque la meta todavía no estuviera cumplida.",
@@ -3835,9 +3835,9 @@
   "en": "if you didn't follow through: you look at what went wrong in doing it, or split the plan into smaller, concrete steps."
  },
  "index.k0585": {
-  "es": "¿Qué vale el esfuerzo en ese momento? Dietas, cursos, arte, amigos... Elegir entre todo lo que nos daría satisfacción a veces cuesta.",
-  "pt": "O que vale o esforço nesse momento? Dietas, cursos, arte, amigos... Escolher entre tudo o que nos daria satisfação às vezes é difícil.",
-  "en": "What is worth the effort at that moment? Diets, courses, art, friends... Choosing among everything that would satisfy us is sometimes hard."
+  "es": "Cuando ves juntas todas tus opciones, puedes compararlas y elegir por dónde empezar.",
+  "pt": "Quando você vê juntas todas as suas opções, pode compará-las e escolher por onde começar.",
+  "en": "When you see all your options together, you can compare them and choose where to start."
  },
  "index.k0586": {
   "es": "La pregunta completa sería:",
@@ -4025,9 +4025,9 @@
   "en": "And over time you see the trend: whether something keeps giving you what you expected, or whether it drops."
  },
  "index.k0616": {
-  "es": "Hoy, con tanta información, incertidumbre sobre el futuro y las tecnologías, hay algo que sí está en nuestras manos: saber si estamos haciendo lo que nos da más satisfacción a largo plazo. Algo que puede ayudarnos a disfrutar el hoy es saber que tenemos el mejor plan posible. Cuando una expectativa tiene un plan concreto, el cerebro deja de darle tantas vueltas.",
-  "pt": "Hoje, com tanta informação, incerteza sobre o futuro e as tecnologias, há algo que está nas nossas mãos: saber se estamos fazendo o que nos dá mais satisfação a longo prazo. Algo que pode nos ajudar a aproveitar o hoje é saber que temos o melhor plano possível. Quando uma expectativa tem um plano concreto, o cérebro para de dar tantas voltas nela.",
-  "en": "Today, with so much information and uncertainty about the future and technology, there is something in our hands: knowing whether we are doing what gives us the most long-term satisfaction. Something that can help us enjoy today is knowing we have the best possible plan. When an expectation has a concrete plan, the brain stops going over it so much."
+  "es": "Hoy, con tanta información, incertidumbre sobre el futuro y las tecnologías, hay algo que sí está en nuestras manos: saber si estamos haciendo lo que nos da más satisfacción a largo plazo.",
+  "pt": "Hoje, com tanta informação, incerteza sobre o futuro e as tecnologias, há algo que está nas nossas mãos: saber se estamos fazendo o que nos dá mais satisfação a longo prazo.",
+  "en": "Today, with so much information and uncertainty about the future and technology, there is something in our hands: knowing whether we are doing what gives us the most long-term satisfaction."
  },
  "index.k0617": {
   "es": "Que funcione es una apuesta, y te invitamos a hacerla con nosotros. Puede ayudarte mucho o poco. Al final tendrás datos para juzgar cuánto vale conocerte en tu vida.",
@@ -4145,24 +4145,19 @@
   "en": "We count money, not satisfaction"
  },
  "index.k0637": {
-  "es": "Guardamos videos, cursos y apps que prometen mucho, y los usamos poco.",
-  "pt": "Guardamos vídeos, cursos e apps que prometem muito, e usamos pouco.",
-  "en": "We save videos, courses and apps that promise a lot, and we barely use them."
+  "es": "En lo cotidiano, en cambio, guardamos videos, cursos y apps que prometen mucho, y los usamos poco.",
+  "pt": "No dia a dia, porém, guardamos vídeos, cursos e apps que prometem muito, e usamos pouco.",
+  "en": "In everyday life, though, we save videos, courses and apps that promise a lot, and we barely use them."
  },
  "index.k0638": {
   "es": "Cursos: en los cursos abiertos en línea de Harvard y el MIT, la mitad de los inscritos nunca entró, y solo un 3 % terminó en 2017-18 (Reich y Ruipérez-Valiente, 2019, Science). Apps: en las de bienestar emocional, a los 15 días sigue cerca del 4 % (mediana de 59 apps; Baumel y colegas, 2019). Lo de los videos es observación nuestra.",
   "pt": "Cursos: nos cursos abertos on-line de Harvard e do MIT, metade dos inscritos nunca entrou, e só 3% terminaram em 2017-18 (Reich e Ruipérez-Valiente, 2019, Science). Apps: nos de bem-estar emocional, depois de 15 dias continuam cerca de 4% (mediana de 59 apps; Baumel e colegas, 2019). O dos vídeos é observação nossa.",
   "en": "Courses: in the open online courses from Harvard and MIT, half of those who signed up never entered, and only 3% finished in 2017-18 (Reich and Ruipérez-Valiente, 2019, Science). Apps: with emotional well-being apps, about 4% of people are still using them after 15 days (median of 59 apps; Baumel and colleagues, 2019). The part about videos is our own observation."
  },
- "index.k0639": {
-  "es": "Necesitamos una herramienta para probar herramientas.",
-  "pt": "Precisamos de uma ferramenta para experimentar ferramentas.",
-  "en": "We need a tool for trying out tools."
- },
  "index.k0640": {
-  "es": "ESTIMAT es un diario que te va sumando piezas para mapear y filtrar lo que potencia tu satisfacción. Nuestra apuesta: si te comprendes mejor, ganas más bienestar a largo plazo.",
-  "pt": "ESTIMAT é um diário que vai somando peças para você mapear e filtrar o que potencializa sua satisfação. Nossa aposta: se você se compreende melhor, ganha mais bem-estar a longo prazo.",
-  "en": "ESTIMAT is a journal that keeps adding pieces to help you map and filter what boosts your satisfaction. Our bet: if you understand yourself better, you gain more long-term well-being."
+  "es": "En nuestro diario puedes ir sumando piezas para mapear y filtrar lo que potencia tu satisfacción.",
+  "pt": "No nosso diário, você pode ir somando peças para mapear e filtrar o que potencializa sua satisfação.",
+  "en": "In our journal you can keep adding pieces to map and filter what boosts your satisfaction."
  },
  "index.k0641": {
   "es": "¿Y si contáramos también la satisfacción?",
@@ -4313,5 +4308,20 @@
   "es": "Proponemos un camino: conocerte con tus propios datos, en lo que te sale bien y en lo que te sale mal. Ves dónde fallan tus predicciones sobre ti y decides mejor con eso.",
   "pt": "Propomos um caminho: conhecer-se com seus próprios dados, no que dá certo e no que dá errado. Você vê onde suas previsões sobre si mesmo falham e decide melhor com isso.",
   "en": "We propose a path: getting to know yourself through your own data, in what goes well and what goes badly. You see where your predictions about yourself fail and decide better with that."
+ },
+ "index.k0671": {
+  "es": "¿Qué vale tu esfuerzo hoy? Dietas, cursos, arte, amigos... Elegir entre todo lo que nos daría satisfacción a veces cuesta. ESTIMAT te ayuda a probar y ver qué te funciona a ti.",
+  "pt": "O que vale o seu esforço hoje? Dietas, cursos, arte, amigos... Escolher entre tudo o que nos daria satisfação às vezes é difícil. O ESTIMAT ajuda você a experimentar e ver o que funciona para você.",
+  "en": "What is worth your effort today? Diets, courses, art, friends... Choosing among everything that would satisfy us is sometimes hard. ESTIMAT helps you try things out and see what works for you."
+ },
+ "index.k0672": {
+  "es": "Nuestra apuesta: si te comprendes mejor, ganas más bienestar a largo plazo.",
+  "pt": "Nossa aposta: se você se compreende melhor, ganha mais bem-estar a longo prazo.",
+  "en": "Our bet: if you understand yourself better, you gain more long-term well-being."
+ },
+ "index.k0673": {
+  "es": "Algo que puede ayudarnos a disfrutar el hoy es saber que tenemos el mejor plan posible. Cuando una expectativa tiene un plan concreto, el cerebro deja de darle tantas vueltas.",
+  "pt": "Algo que pode nos ajudar a aproveitar o hoje é saber que temos o melhor plano possível. Quando uma expectativa tem um plano concreto, o cérebro para de dar tantas voltas nela.",
+  "en": "Something that can help us enjoy today is knowing we have the best possible plan. When an expectation has a concrete plan, the brain stops going over it so much."
  }
 }
